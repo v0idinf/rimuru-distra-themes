@@ -1,0 +1,176 @@
+{
+  "name": "Rimuru #21 \u2014 Crimson",
+  "description": "Custom translucent Rimuru Tempest theme (#21, Crimson palette) tuned for Distra.",
+  "authors": [
+    {
+      "name": "v0id.inf"
+    }
+  ],
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#F2E4E6"
+    ],
+    "HEADER_SECONDARY": [
+      "#C7A3A8"
+    ],
+    "TEXT_NORMAL": [
+      "#F2E4E6"
+    ],
+    "TEXT_MUTED": [
+      "#9E888B"
+    ],
+    "TEXT_LINK": [
+      "#7180EB"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#C7A3A8"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#F07585"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#F2E4E6"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#9E888B8C"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#161112B8"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#1D1718CC"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#110D0DD6"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#110D0DE0"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#6B2F37E6"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#221B1CF0"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#161112B8"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#1D1718D1"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#110D0DEB"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#1D171873"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#E0546724"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#E054673D"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#E0546747"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#E0546733"
+    ],
+    "BACKGROUND_MENTIONED": [
+      "#E0546729"
+    ],
+    "BACKGROUND_MENTIONED_HOVER": [
+      "#E054673D"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#E0546773"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "transparent"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#E0546773"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "transparent"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#241C1DC7"
+    ],
+    "CHAT_BACKGROUND": [
+      "#110D0D6B"
+    ],
+    "CHAT_INPUT_CONTAINER_BACKGROUND": [
+      "#241C1DC7"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#C7A3A8"
+    ],
+    "CHANNEL_ICON": [
+      "#F07585"
+    ],
+    "KEYBOARD": [
+      "#110D0D"
+    ],
+    "CARD_PRIMARY_BG": [
+      "#1D1718D6"
+    ],
+    "CARD_SECONDARY_BG": [
+      "#110D0DDB"
+    ],
+    "BG_BASE_PRIMARY": [
+      "#161112BD"
+    ],
+    "BG_BASE_SECONDARY": [
+      "#1D1718D1"
+    ],
+    "BG_BASE_TERTIARY": [
+      "#110D0DE0"
+    ],
+    "BG_MOD_FAINT": [
+      "#E054671A"
+    ],
+    "BG_MOD_SUBTLE": [
+      "#E0546729"
+    ],
+    "BG_MOD_STRONG": [
+      "#E054673D"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#221B1C"
+    ],
+    "SPOILER_REVEALED_BACKGROUND": [
+      "#1D1718BF"
+    ],
+    "TEXT_DANGER": [
+      "#F87171"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#F2E4E6",
+    "PRIMARY_200": "#C7A3A8",
+    "PRIMARY_300": "#F07585",
+    "PRIMARY_360": "#C7A3A8",
+    "PRIMARY_400": "#9E888B",
+    "PRIMARY_500": "#6B2F37",
+    "PRIMARY_600": "#161112",
+    "PRIMARY_630": "#1D1718",
+    "PRIMARY_660": "#110D0D",
+    "PRIMARY_700": "#110D0D",
+    "PRIMARY_800": "#110D0D",
+    "BRAND_260": "#F07585",
+    "BRAND_360": "#E05467",
+    "BRAND_500": "#E05467",
+    "BRAND_560": "#6B2F37",
+    "WHITE_500": "#F2E4E6",
+    "RED_400": "#F87171",
+    "GREEN_360": "#4ADE80",
+    "YELLOW_300": "#FACC15"
+  },
+  "background": {
+    "url": "https://raw.githubusercontent.com/v0idinf/rimuru-distra-themes/main/images/rimuru_21.jpg",
+    "blur": 0,
+    "alpha": 0.82
+  },
+  "spec": 2
+}
